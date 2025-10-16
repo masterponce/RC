@@ -1,0 +1,38 @@
+
+## Explicación de la Implementación
+
+### 1. Análisis de Vecindad
+- Obtiene el país solicitado y sus vecinos
+- Calcula la población total de la región fronteriza
+- Identifica vecinos que comparten idiomas oficiales mediante intersección de conjuntos
+
+### 2. Rutas Terrestres
+- Utiliza BFS (Breadth-First Search) para encontrar la ruta más corta
+- Construye un grafo de conexiones terrestres entre países
+- Maneja casos especiales como países idénticos o sin conexión
+
+### 3. Estadísticas Regionales
+- Calcula métricas agregadas para una región:
+  - Total y promedio de población
+  - Conteo de idiomas únicos
+  - Top 5 países por población
+
+### 4. Búsqueda Avanzada
+- Aplica filtros combinados (lógica AND)
+- Filtra por:
+  - Rango de población
+  - Región geográfica
+  - Idiomas (al menos uno de los especificados)
+- Retorna resultados con nombre y código de país
+
+### Manejo de Errores
+- Captura errores de la API externa
+- Proporciona respuestas HTTP adecuadas (404, 503, etc.)
+- Maneja excepciones generales con código 500
+
+### Optimizaciones
+- Usa conjuntos para comparaciones eficientes de idiomas
+- Implementa BFS para rutas óptimas
+- Minimiza peticiones a la API externa cuando es posible
+
+Esta implementación cumple con todos los requisitos técnicos y funcionales solicitados, incluyendo la dockerización opcional.
